@@ -1,0 +1,9 @@
+# Core dependencies
+faster-whisper==0.10.1
+pydub==0.25.1
+
+# FFmpeg wrapper (optional, for easier subprocess management)
+ffmpeg-python==0.2.1
+
+# Utilities
+numpy==1.24.3

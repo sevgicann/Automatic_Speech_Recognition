@@ -1,0 +1,20 @@
+{
+  "audio": {
+    "format": "wav",
+    "bitrate": "320k"
+  },
+  "whisper": {
+    "model_size": "base",
+    "device": "auto",
+    "compute_type": "auto",
+    "language": null
+  },
+  "subtitle": {
+    "format": "srt",
+    "chars_per_line": 42
+  },
+  "paths": {
+    "output": "./output",
+    "temp": "./temp"
+  }
+}
